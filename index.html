@@ -94,4 +94,5 @@ function cpuMove(){if(trisOver)return;const empty=trisBoard.map((x,i)=>x?null:i)
 $('trisReset').onclick=()=>{trisBoard=Array(9).fill(null);trisTurn='X';trisOver=false;$('trisStatus').textContent='Tocca una casella e inserisci un giocatore.';renderTris()};
 buildCross();renderTris();loadQuiz();refresh();
 </script>
+<script src="pro-arena.js"></script>
 </body></html>
